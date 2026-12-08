@@ -1,0 +1,276 @@
+{
+ "name": "07.12 ads daryna",
+ "raw": "/path/to/raw/Ads.MOV",
+ "blocks": {
+  "Hook 1": {
+   "ranges": [
+    [
+     64.5,
+     75.56
+    ]
+   ],
+   "text": "If you're a coach or service provider doing at least 50k a month and your ads aren't converting the way you want look at what your leads see between the ad and the sales call",
+   "card": {
+    "lines": [
+     "*$50K/MO* COACHES:",
+     "WHY YOUR ADS DON'T CONVERT"
+    ],
+    "until": "sales call"
+   }
+  },
+  "Hook 2": {
+   "ranges": [
+    [
+     129.84,
+     137.62
+    ]
+   ],
+   "text": "If you run a million dollar business running ads tried hiring for content but hate managing creatives this is for you",
+   "card": {
+    "lines": [
+     "*$1M* BUSINESS RUNNING ADS?",
+     "READ THIS"
+    ],
+    "until": "for you"
+   }
+  },
+  "Hook 3": {
+   "ranges": [
+    [
+     144.1,
+     149.3
+    ]
+   ],
+   "text": "If your content stops every time you get busy the whole thing still runs on you",
+   "card": {
+    "lines": [
+     "CONTENT *STOPS* WHEN",
+     "YOU GET BUSY?"
+    ],
+    "until": "on you"
+   }
+  },
+  "Hook 4": {
+   "ranges": [
+    [
+     164.02,
+     167.46
+    ],
+    [
+     168.3,
+     169.7
+    ]
+   ],
+   "text": "If you hired an editor and still making all the content decisions you hired for the wrong role",
+   "card": {
+    "lines": [
+     "HIRED AN *EDITOR?*",
+     "IT'S THE WRONG ROLE"
+    ],
+    "until": "wrong role"
+   }
+  },
+  "Hook 5": {
+   "ranges": [
+    [
+     203.2,
+     210.2
+    ]
+   ],
+   "text": "Your marketing team may be strong but who turns the leadership that you already have into the content that pre-sells for you",
+   "card": {
+    "lines": [
+     "*STRONG TEAM* → *NO CONTENT*",
+     "HERE'S WHY"
+    ],
+    "until": "for you"
+   }
+  },
+  "Hook 6": {
+   "ranges": [
+    [
+     222.65,
+     226.4
+    ],
+    [
+     236.28,
+     239.58
+    ]
+   ],
+   "text": "Most companies hire a content person first and then build a system And this is how content turns into one more thing that you need to manage",
+   "card": {
+    "lines": [
+     "*PERSON FIRST* → *SYSTEM FIRST*",
+     "WHY CONTENT FAILS"
+    ],
+    "until": "to manage"
+   }
+  },
+  "Body 1": {
+   "ranges": [
+    [
+     271.9,
+     283.16
+    ],
+    [
+     299.0,
+     303.06
+    ],
+    [
+     306.0,
+     308.02
+    ],
+    [
+     350.0,
+     352.14
+    ],
+    [
+     354.48,
+     357.1
+    ]
+   ],
+   "text": "We build the whole system first Your positioning messaging your content strategy how you film how content gets published when how many and the quality bar Then we install a dedicated content operator inside your business Your team brings the expertise your content person turns this into content that backs up the sales process that you already have"
+  },
+  "Body 2": {
+   "ranges": [
+    [
+     362.72,
+     364.26
+    ],
+    [
+     375.22,
+     379.22
+    ],
+    [
+     396.3,
+     400.8
+    ],
+    [
+     457.76,
+     462.26
+    ]
+   ],
+   "text": "Ads get your attention Content is what warms the buyer up even before they talk to sales They see how you think they trust your offer and they stay close until they're ready We build and run the content system that turns your expertise into the nurture layer"
+  },
+  "Body 3": {
+   "ranges": [
+    [
+     495.92,
+     499.62
+    ],
+    [
+     502.04,
+     510.9
+    ],
+    [
+     518.1,
+     519.88
+    ],
+    [
+     525.05,
+     535.72
+    ]
+   ],
+   "text": "We install a dedicated content operator inside your business One person that owns the scripting strategy production publishing and quality control inside a system that we built for you You get one accountable owner and no one on the team has to hire to manage them"
+  },
+  "Body 4": {
+   "ranges": [
+    [
+     543.08,
+     546.42
+    ],
+    [
+     549.64,
+     552.06
+    ],
+    [
+     555.04,
+     557.76
+    ],
+    [
+     561.34,
+     563.52
+    ],
+    [
+     567.04,
+     570.0
+    ]
+   ],
+   "text": "We hire train and place the operator for you If the person doesn't work out we replace them We build a system install the person and content goes out consistently without your leadership team managing every task"
+  },
+  "CTA A": {
+   "ranges": [
+    [
+     574.672,
+     576.54,
+     "exact"
+    ]
+   ],
+   "text": "Book a call and I will show you how we build it"
+  },
+  "CTA B": {
+   "ranges": [
+    [
+     607.44,
+     610.98
+    ]
+   ],
+   "text": "Book a call and I will show you how we will build it and run it inside your business"
+  }
+ },
+ "fix": {
+  "goal": "call",
+  "you're on a million": "you run a million",
+  "try it hiding for": "tried hiring for",
+  "pre sales": "pre-sells",
+  "you're positioning": "Your positioning",
+  "we build it on the content": "We build and run the content",
+  "owns a scripting": "owns the scripting",
+  "have in the content": "have into the content",
+  "that we build for you": "that we built for you",
+  "coaching service": "coach or service",
+  "coaches service": "coach or service",
+  "coach service": "coach or service",
+  "try hiding for": "tried hiring for",
+  "try hiding": "tried hiring",
+  "tried hiding": "tried hiring",
+  "works the buyer": "warms the buyer",
+  "warm the buyer": "warms the buyer",
+  "installed a dedicated": "install a dedicated",
+  "built the whole": "build the whole",
+  "pre sells": "pre-sells"
+ },
+ "highlight": [
+  "50k",
+  "million",
+  "ads",
+  "leads",
+  "editor",
+  "wrong",
+  "busy",
+  "strong",
+  "pre-sells",
+  "system",
+  "operator",
+  "expertise",
+  "nurture",
+  "trust",
+  "owner",
+  "accountable",
+  "replace",
+  "consistently",
+  "book",
+  "call",
+  "click"
+ ],
+ "formats": [
+  "9x16"
+ ],
+ "combos": {
+  "hooks": "all",
+  "bodies": "all",
+  "ctas": [
+   "CTA B"
+  ]
+ }
+}
